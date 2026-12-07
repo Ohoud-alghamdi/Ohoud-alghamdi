@@ -1,16 +1,21 @@
-## Hi there 👋
+# Hi, I'm Ohoud 👋
 
-<!--
-**Ohoud-alghamdi/Ohoud-alghamdi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Data Science & AI Student
 
-Here are some ideas to get you started:
+💡 I enjoy building real-world projects and joining hackathons
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🌐 Frontend / Web Design in team projects
+
+🌱 Currently learning: Python, Excel, Power BI
+
+## 🛠️ Skills
+
+Python · Excel · Power BI · HTML · CSS
+
+## 🚀 Projects
+
+Coming soon...
+
+## 📫 Contact
+
+LinkedIn: (add your link here)
