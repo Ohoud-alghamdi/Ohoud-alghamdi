@@ -18,4 +18,4 @@ Coming soon...
 
 ## 📫 Contact
 
-LinkedIn: (add your link here)
+[LinkedIn](https://www.linkedin.com/in/ohoud-alghamdi-4a2a26454/)
